@@ -6,7 +6,7 @@ The version my wife purchased was the "Mac" version, but I was feeling too lazy 
 ![Unpacked and Installed!](https://github.com/kevingigiano/neat-legacy/blob/master/scanner-installed.PNG)
 
 ## Legacy Turd
-After a bit of digging on the Neat website ([https://www.neat.com/]https://www.neat.com/), I found a lot had changed.  Neat had decided to abandon their software and completely move to the cloud.  Part of their new business model was to charge a subscription fee to use their software.  The subscription ([https://www.neat.com/plans-pricing/](https://www.neat.com/plans-pricing/) is anywhere from $80/yr-$250/yr, and that is on top of the $400-$600 you have to shell out for their fancy scanner.  Neat had discontinued the desktop version of their software and now refers to it as "Unsupported Legacy" (https://support.neat.com/helpcenter/legacy-support/).  In fact, they stopped providing downloads of said legacy software sometime in 2018.  
+After a bit of digging on the Neat website (https://www.neat.com/), I found a lot had changed.  Neat had decided to abandon their software and completely move to the cloud.  Part of their new business model was to charge a subscription fee to use their software.  The subscription (https://www.neat.com/plans-pricing/) is anywhere from $80/yr-$250/yr, and that is on top of the $400-$600 you have to shell out for their fancy scanner.  Neat had discontinued the desktop version of their software and now refers to it as "Unsupported Legacy" (https://support.neat.com/helpcenter/legacy-support/).  In fact, they stopped providing downloads of said legacy software sometime in 2018.  
 
 ### Plain Jane
 They do provide basic drivers and a very vanilla desktop scanning application with no bells or whistles.  What I needed was a way to scan in lots of receipts and turn them into a single document. This plain Jane version just wasn't going to cut it.
@@ -27,7 +27,7 @@ After doing a bit more research I come to find that Neat has decided to basicall
 * [https://www.consumeraffairs.com/document-scanners/neat.html?page=12](https://www.consumeraffairs.com/document-scanners/neat.html?page=12)
 * [https://www.bbb.org/us/pa/phila/profile/computer-software/the-neat-company-inc-0241-45556105/customer-reviews](https://www.bbb.org/us/pa/phila/profile/computer-software/the-neat-company-inc-0241-45556105/customer-reviews)
 
-Neat claims that you can still use the legacy software without any problems.  That is not true unless you have an existing account. I never had an account as it took me 4 years to unpack mine.  My window to create an account was long gone.  To make things even worse, Neat provides zero support for anything legacy related, including creating accounts.  The comments on the consumer affairs site made it clear I would get no help from Neat.
+Neat claims that you can still use the legacy software without any problems.  This is only true if you have an existing account. I never had an account as it took me 4 years to unpack mine.  My window to create an account was long gone.  To make things even worse, Neat provides zero support for anything legacy related, including creating accounts.  The comments on the consumer affairs site made it clear I would get no help from Neat.
 
 ## Get To Work
 At this point, I am pissed.  I feel ripped off and taken advantage of.  After sulking for all of 5 minutes, my inner hacker kicks in.  No, I'm not going to take it.  I am going to make their sh!tty software work the way it was supposed to 4 years ago.  
