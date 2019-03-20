@@ -79,6 +79,6 @@ Not everyone wants the promises of cloud driven snake oil.
 
 Innovation is good and doesn't require cannibalizing or punishing your existing customer base.
 
-* Checkout the read me for instructions on how to deploy this (https://github.com/kevingigiano/neat-legacy).
-* Super big thank you to 0xd4d for creating dnSpy!!!!!!!
+* Checkout the read me for instructions on how to deploy: (https://github.com/kevingigiano/neat-legacy).
+* Super big thank you to https://github.com/0xd4d for creating dnSpy!!!!!!!
 
