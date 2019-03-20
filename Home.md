@@ -30,7 +30,7 @@ After doing a bit more research I come to find that Neat has decided to basicall
 Neat claims that you can still use the legacy software without any problems.  This is only true if you have an existing account. I never had an account as it took me 4 years to unpack mine.  My window to create an account was long gone.  To make things even worse, Neat provides zero support for anything legacy related, including creating accounts.  The comments on the consumer affairs site made it clear I would get no help from Neat.
 
 ## Get To Work
-At this point, I am pissed.  I feel ripped off and taken advantage of.  After sulking for all of 5 minutes, my inner hacker kicks in.  No, I'm not going to take it.  I am going to make their sh!tty software work the way it was supposed to 4 years ago.  
+At this point, I am pissed.  I feel ripped off and taken advantage of.  After sulking for all of 5 minutes, my inner hacker kicked in.  No, I'm not going to take it.  I am going to make their sh!tty software work the way it was supposed to 4 years ago.  
 My task is simple:
 * Figure out where the login dialogue is created and removed it.
 
