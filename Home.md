@@ -1,12 +1,12 @@
 ## Background
 About 4 years ago, my wife purchased the Neat Desk Scanner for me as a Christmas gift.  At the time it cost somewhere in the neighborhood of $450.  The exact model she got me is a ND-1000.  Unfortunately, I got busy and never got around to using it.  Fast forward to tax season 2019. I have a mountain of receipts I need to scan in. I had also be looking for a quick way to scan in lots of old pictures.  After some quick searching on Amazon for a suitable product, I remembered I had a Neat Desk scanner.  Great!  Problem solved.  I finally have a use for this fancy scanner and my wife can stop giving me a hard time that I didn't like her gift (I am notoriously hard to buy gifts for).
 
-![Unpacked and Installed!](https://github.com/kevingigiano/neat-legacy/blob/master/scanner-installed.PNG)
-
 The version my wife purchased was the "Mac" version, but I was feeling too lazy to drag my Mac Mini into my office.  So I got to work unboxing my 4 year old gift and plugged it into my Windows 10 development laptop.  I knew damn well that the only difference between the Mac version and the Windows version was the included software.  No sweat, I figured I would just go to the Neat website and download a copy. Seamed simple enough.
 
+![Unpacked and Installed!](https://github.com/kevingigiano/neat-legacy/blob/master/scanner-installed.PNG)
+
 ## Legacy Turd
-After a bit of digging on the Neat website ([https://www.neat.com/](https://www.neat.com/), I found a lot had changed.  Neat had decided to abandon their software and completely move to the cloud.  Part of their new business model was to charge a subscription fee to use their software.  The subscription ([https://www.neat.com/plans-pricing/](https://www.neat.com/plans-pricing/) is anywhere from $80/yr-$250/yr, and that is on top of the $400-$600 you have to shell out for their fancy scanner.  Neat had discontinued the desktop version of their software and now refers to it as "Unsupported Legacy" (https://support.neat.com/helpcenter/legacy-support/).  In fact, they stopped providing downloads of said legacy software sometime in 2018.  
+After a bit of digging on the Neat website ([https://www.neat.com/]https://www.neat.com/), I found a lot had changed.  Neat had decided to abandon their software and completely move to the cloud.  Part of their new business model was to charge a subscription fee to use their software.  The subscription ([https://www.neat.com/plans-pricing/](https://www.neat.com/plans-pricing/) is anywhere from $80/yr-$250/yr, and that is on top of the $400-$600 you have to shell out for their fancy scanner.  Neat had discontinued the desktop version of their software and now refers to it as "Unsupported Legacy" (https://support.neat.com/helpcenter/legacy-support/).  In fact, they stopped providing downloads of said legacy software sometime in 2018.  
 
 ### Plain Jane
 They do provide basic drivers and a very vanilla desktop scanning application with no bells or whistles.  What I needed was a way to scan in lots of receipts and turn them into a single document. This plain Jane version just wasn't going to cut it.
