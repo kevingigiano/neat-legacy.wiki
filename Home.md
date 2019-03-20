@@ -32,12 +32,13 @@ Neat claims that you can still use the legacy software without any problems.  Th
 ## Get To Work
 At this point, I am pissed.  I feel ripped off and taken advantage of.  After sulking for all of 5 minutes, my inner hacker kicked in.  No, I'm not going to take it.  I am going to make their sh!tty software work the way it was supposed to 4 years ago.  
 My task is simple:
+
 * Figure out where the login dialogue is created and removed it.
 
 Now in the past, I had done this type of thing using a really awesome tool called Resource Hacker.
 * [http://www.angusj.com/resourcehacker/](http://www.angusj.com/resourcehacker/)
 
-For some reason, I just wasn't finding any resources that could edit.  After further examination of files laid down on my W`indows box, I soon realized this was a .Net application and Resource Hacker wasn't going to cut it.  
+For some reason, I just wasn't finding any resources that could edit.  After further examination of files laid down on my Windows box, I soon realized this was a .Net application and Resource Hacker wasn't going to cut it.  
 
 ## Digging Further
 It has been a while since I have done any serious .Net development.  Even just a few years ago, disassembling a .Net application was a relatively simple thing.  The only problem with the tools I was vaguely familiar with, was they let you see some of the code, but often the method and variable names where obfuscated.  This made it hard to make sense of what you were looking at.  The other problem I would have was not being able to make permanent changes to disassembled code without re-compiling everything.  This is especially futile in a situation like this where you don't have complete source code available.
