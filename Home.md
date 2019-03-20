@@ -1,6 +1,8 @@
 ## Background
 About 4 years ago, my wife purchased the Neat Desk Scanner for me as a Christmas gift.  At the time it cost somewhere in the neighborhood of $450.  The exact model she got me is a ND-1000.  Unfortunately, I got busy and never got around to using it.  Fast forward to tax season 2019. I have a mountain of receipts I need to scan in. I had also be looking for a quick way to scan in lots of old pictures.  After some quick searching on Amazon for a suitable product, I remembered I had a Neat Desk scanner.  Great!  Problem solved.  I finally have a use for this fancy scanner and my wife can stop giving me a hard time that I didn't like her gift (I am notoriously hard to buy gifts for).
 
+![Unpacked and Installed!](https://github.com/kevingigiano/neat-legacy/blob/master/scanner-installed.PNG)
+
 The version my wife purchased was the "Mac" version, but I was feeling too lazy to drag my Mac Mini into my office.  So I got to work unboxing my 4 year old gift and plugged it into my Windows 10 development laptop.  I knew damn well that the only difference between the Mac version and the Windows version was the included software.  No sweat, I figured I would just go to the Neat website and download a copy. Seamed simple enough.
 
 ## Legacy Turd
