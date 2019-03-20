@@ -43,8 +43,8 @@ For some reason, I just wasn't finding any resources that could edit.  After fur
 ## Digging Further
 It has been a while since I have done any serious .Net development.  Even just a few years ago, disassembling a .Net application was a relatively simple thing.  The only problem with the tools I was vaguely familiar with, was they let you see some of the code, but often the method and variable names where obfuscated.  This made it hard to make sense of what you were looking at.  The other problem I would have was not being able to make permanent changes to disassembled code without re-compiling everything.  This is especially futile in a situation like this where you don't have complete source code available.
 
-So I did a bit more searching and came across an absolutely awesome open source tool
-[https://github.com/0xd4d/dnSpy](https://github.com/0xd4d/dnSpy)
+So I did a bit more searching and came across an absolutely awesome open source tool:
+* [https://github.com/0xd4d/dnSpy](https://github.com/0xd4d/dnSpy)
 
 This tool that was able to:
 * Disassemble a .Net program
