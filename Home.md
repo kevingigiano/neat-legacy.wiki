@@ -23,7 +23,7 @@ Upon opening the Neat Desktop software first time, I am greeted with this monstr
 ***
 
 ## Research
-After doing a bit more research I come to find that Neat has decided to basically give the middle finger to anyone who ever purchased their products.  The list of complains is stunning:
+After doing a bit more research I come to find that Neat has decided to basically give the middle finger to anyone who ever purchased their products.  The list of complaints are stunning:
 * [https://www.consumeraffairs.com/document-scanners/neat.html?page=12](https://www.consumeraffairs.com/document-scanners/neat.html?page=12)
 * [https://www.bbb.org/us/pa/phila/profile/computer-software/the-neat-company-inc-0241-45556105/customer-reviews](https://www.bbb.org/us/pa/phila/profile/computer-software/the-neat-company-inc-0241-45556105/customer-reviews)
 
