@@ -13,6 +13,7 @@ They do provide basic drivers and a very vanilla desktop scanning application wi
 
 After a bit of research, I found a copy of the last incarnation of Neats legacy software.
 * [http://techmatetips.com/neat-desktop-software-v5-7-1-download/](http://techmatetips.com/neat-desktop-software-v5-7-1-download/)
+* Backup copy (Thanks Ryan): [https://github.com/rashaunny/Neat-Receipts-Desktop-Leagacy-v5.7.1](https://github.com/rashaunny/Neat-Receipts-Desktop-Leagacy-v5.7.1)
 
 I run through the process to install the software and am ready to get my giant pile of receipts scanned.
 Upon opening the Neat Desktop software first time, I am greeted with this monstrosity of a message:
